@@ -3,8 +3,8 @@
 |---|---|---|---|---|
 | id|INT(11)||PK    |   |
 | time|TIMESTAMP|дата и время отправки||   |
-| author_id|VARCHAR(255)|пользователь, которого заблокировали|FK n->1|   |
-| recipient_id|VARCHAR(255)|пользователь, которого заблокировали|FK n->1|   |
-| message_text|VARCHAR(255)|пользователь, которого заблокировали||   |
+| author_id|INT(11)||FK n->1|   |
+| recipient_id|INT(11)||FK n->1|   |
+| message_text|VARCHAR(2048)|||   |
 | read_status |ENUM|статус прочтения:<br>SENT (не прочитано)<br>READ (прочитано)|
 |   |
